@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Formulario de comentarios</h1>
+    <form action="/procesar-datos.php" method="POST">
+      <label for="fnombre">Nombre</label><br />
+      <input type="text" id="fnombre" name="fnombre" /><br />
+      <label for="fapellido">Apellido</label><br />
+      <input type="text" id="fapellido" name="fapellido" /><br />
+
+      <div>
+        <h2>Conocimientos de software</h2>
+        <br />
+        <input type="radio" id="html" name="f_software" value="HTML" />
+        <label for="html">HTML</label><br />
+        <input type="radio" id="css" name="f_software" value="CSS" />
+        <label for="css">CSS</label><br />
+        <input
+          type="radio"
+          id="javascript"
+          name="f_software"
+          value="JAVASCRIPT"
+        />
+        <label for="javascript">JAVASCRIPT</label><br />
+      </div>
+
+      <div>
+        <h2>Conocimientos de idiomas</h2>
+        <input type="checkbox" id="spanish" name="f_idioma" value="spanish" />
+        <label for="spanish">ESPAñOL</label><br />
+        <input type="checkbox" id="english" name="f_idioma2" value="english" />
+        <label for="english">INGLES</label><br />
+        <input type="checkbox" id="frances" name="f_idioma3" value="frances" />
+        <label for="frances">FRANCES</label><br />
+      </div>
+
+      <br />
+      <input type="submit" value="Enviar datos" />
+    </form>
+    <br />
+    <a href="index.html">Ir a pagina principal</a>
+  </body>
+</html>
